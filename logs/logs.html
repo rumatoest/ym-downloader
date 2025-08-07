@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title data-i18n="logPageName">System Logs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 data-i18n="downloadLogsTitle">System Logs</h1>
+    <div id="log-counters">
+        <p><span data-i18n="totalLogsLabel">Total Logs</span>: <span id="total-log-count">0</span></p>
+        <p><span data-i18n="errorLogsLabel">Error Logs</span>: <span id="error-log-count">0</span></p>
+    </div>
+
+    <div class="filters">
+        <div id="quick-filters">
+            <h2 data-i18n="textFilterTitle">Text filter</h2><button data-i18n="removedFromYMTracksBtn" data-filter="!track.available">Removed from
+                YM Tracks</button>
+            <button data-filter="UGC" data-i18n="uploadedByUserTracksBtn">Uploaded by user tracks</button>
+            <button data-filter="Error" data-i18n="errorTracksBtn">Error tracks</button>
+            <button data-filter="" class="clear-btn" data-i18n="clearFiltersBtn">Clear filter</button>
+        </div><input type="text" id="log-filter" data-i18n="filterPlaceholder" placeholder="Filter logs...">
+    </div>
+
+    <div id="log-container">
+        <!-- Logs will be inserted here -->
+    </div>
+    <button id="clear-logs" class="clear-btn" data-i18n="clearLogsBtn">Clear Logs</button>
+    <button id="export-logs" class="export-btn" data-i18n="exportLogsBtn">Export Logs</button>
+    <button id="build-download-log" class="build-btn" title="" data-i18n-title="buildDownloadLogBtn"></button>
+    <script src="../logs.js"></script>
+</body>
+
+</html>
